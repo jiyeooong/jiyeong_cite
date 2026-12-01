@@ -23,6 +23,14 @@ latest_posts:
     --global-bg-color: #f5f6f7;
   }
 
+  html[data-theme="light"] .hero {
+    background: #e3e5e7;
+  }
+
+  html[data-theme="light"] .hero::before {
+    background: none;
+  }
+
   /* Hide al-folio's default page header and right-aligned profile;
      we render a custom hero card instead. */
   .post .post-header { display: none; }
