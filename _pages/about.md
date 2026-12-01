@@ -178,7 +178,8 @@ latest_posts:
   </div>
   <div class="hero-right">
     <p class="hero-bio">
-      Hi! I am an Integrated M.S./Ph.D. student at the <a href="http://cvl.ewha.ac.kr/">Computer Vision Lab</a>, Ewha Womans University, advised by Prof. Dongbo Min. My research interests include unified multimodal models, generative models, video understanding, and model efficiency. Currently, I am working on unified multimodal models that both understand and generate, with a focus on personalizing them to individual concepts.
+      Hi! I am an Integrated M.S./Ph.D. student at the <a href="http://cvl.ewha.ac.kr/">Computer Vision Lab</a>, Ewha Womans University, advised by Prof. Dongbo Min.<br>
+      My research focuses on advancing unified multimodal models for understanding and generation. I am currently exploring multimodal long document understanding and personalization of unified multimodal models (UMMs).
     </p>
     <div class="hero-socials">
       <a href="mailto:wldud8946@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i> Email</a>
