@@ -19,6 +19,10 @@ latest_posts:
 ---
 
 <style>
+  html[data-theme="light"] {
+    --global-bg-color: #f5f6f7;
+  }
+
   /* Hide al-folio's default page header and right-aligned profile;
      we render a custom hero card instead. */
   .post .post-header { display: none; }
