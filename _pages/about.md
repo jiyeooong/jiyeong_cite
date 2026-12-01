@@ -128,6 +128,10 @@ latest_posts:
     text-align: left;
   }
 
+  .section-title + .publications > h2.bibliography:first-child {
+    border-top: 0;
+  }
+
   /* Academic Service timeline list */
   .service-list {
     display: flex;
